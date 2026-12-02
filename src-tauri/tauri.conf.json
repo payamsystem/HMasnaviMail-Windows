@@ -15,6 +15,7 @@
   "bundle": {
     "active": true,
     "targets": ["nsis", "msi"],
+    "icon": ["icons/icon.ico"],
     "category": "Productivity",
     "shortDescription": "Personal workspace and mail",
     "longDescription": "HMasnavi Mail desktop client for Windows"
