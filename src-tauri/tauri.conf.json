@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "HMasnavi Mail",
+  "version": "0.1.0",
+  "identifier": "ir.hmasnavi.mail.desktop",
+  "build": {
+    "frontendDist": "../frontend"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi"],
+    "category": "Productivity",
+    "shortDescription": "Personal workspace and mail",
+    "longDescription": "HMasnavi Mail desktop client for Windows"
+  }
+}
