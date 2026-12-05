@@ -12,3 +12,10 @@ Build artifacts are retained for 14 days.
 See README-fa.md for Persian setup instructions, local build prerequisites, workflow details, and current limitations.
 
 This prototype requires an internet connection and does not provide an offline/native implementation of the web application.
+
+
+## Project management and documentation
+
+- [Project roadmap](docs/PROJECT-ROADMAP.md)
+- [Wiki-style knowledge base](docs/WIKI-INDEX.md)
+- [Open Issues](https://github.com/payamsystem/HMasnaviMail-Windows/issues)
