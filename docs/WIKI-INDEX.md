@@ -4,7 +4,7 @@
 - [معرفی کلاینت دسکتاپ](../README.md)
 - [راهنمای فارسی](../README-fa.md)
 - [نقشهٔ راه](PROJECT-ROADMAP.md)
-- [Issueها](../issues)
+- [Issueها](https://github.com/payamsystem/HMasnaviMail-Windows/issues)
 
 ## تست و انتشار
 - NSIS و MSI را روی Windows تمیز نصب و حذف کنید.
