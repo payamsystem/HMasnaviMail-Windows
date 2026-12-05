@@ -10,7 +10,7 @@ on:
       - 'package.json'
       - '.github/workflows/build-windows.yml'
   push:
-    branches: [main]
+    branches: [main, chore/repository-hygiene]
     paths:
       - 'src-tauri/**'
       - 'frontend/**'
