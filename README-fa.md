@@ -2,31 +2,34 @@
 
 این پروژه یک پوسته دسکتاپ Tauri است که وب‌اپلیکیشن فعلی را در پنجره مستقل ویندوز باز می‌کند.
 
-## نکات نسخه آزمایشی
-- آدرس مقصد فعلی: `https://mail.hmasnavi.ir/`
+## مشخصات
+- آدرس مقصد فعلی: https://mail.hmasnavi.ir/
 - ورود و داده‌ها از همان وب‌سایت استفاده می‌کنند؛ پایگاه داده جداگانه‌ای ساخته نمی‌شود.
-- این نسخه فعلاً WebView2 ویندوز را به کار می‌گیرد و بازنویسی Native صفحات سایت نیست.
+- این نسخه از WebView2 ویندوز استفاده می‌کند و بازنویسی Native صفحات سایت نیست.
 - برای استفاده به اینترنت و در دسترس بودن سایت نیاز دارد.
-- هیچ نام کاربری، رمز عبور یا کلید محرمانه‌ای داخل این مخزن قرار نداده‌اید و نباید قرار دهید.
+- هیچ نام کاربری، رمز عبور یا کلید محرمانه‌ای نباید داخل این مخزن قرار بگیرد.
 
-## ساخت فایل نصب با GitHub Actions
-1. این پوشه را در یک مخزن GitHub جدید بارگذاری کنید؛ محتویات همین پوشه باید در ریشه مخزن باشند.
-2. از زبانه Actions گردش‌کار `Build HMasnavi Mail for Windows` را باز کنید.
-3. گزینه `Run workflow` را اجرا کنید.
-4. پس از پایان موفق، Artifact با نام `HMasnaviMail-Windows-Test-Installers` را دریافت کنید.
-5. داخل Artifact فایل نصب NSIS با پسوند `.exe` و Windows Installer با پسوند `.msi` قرار می‌گیرند.
+## ساخت با GitHub Actions
+
+گردش‌کار build-windows.yml در این حالت‌ها اجرا می‌شود:
+- باز شدن یا به‌روزرسانی Pull Request به شاخه main، در صورت تغییر فایل‌های برنامه
+- Push به شاخه main، در صورت تغییر فایل‌های برنامه
+- اجرای دستی از زبانه Actions
+
+پس از اجرای موفق، Artifact با نام HMasnaviMail-Windows-Test-Installers منتشر می‌شود و شامل فایل نصب NSIS با پسوند exe و Windows Installer با پسوند msi است.
 
 ## ساخت محلی در ویندوز
+
 پیش‌نیازها: Node.js 20، Rust stable، ابزارهای C++ Build Tools و WebView2 Runtime.
 
-```powershell
-npm install
-npm run build:windows
-```
+دستورهای ساخت:
+- npm install
+- npm run build:windows
 
 خروجی‌ها در این مسیرها قرار می‌گیرند:
-- `src-tauri/target/release/bundle/nsis/`
-- `src-tauri/target/release/bundle/msi/`
+- src-tauri/target/release/bundle/nsis/
+- src-tauri/target/release/bundle/msi/
 
 ## محدودیت‌ها
+
 این بسته، کد وب‌سایت یا API را تغییر نمی‌دهد. برای نسخه آفلاین، اعلان‌های بومی، مدیریت پنجره‌ها و یکپارچگی عمیق‌تر با ویندوز باید قابلیت‌ها جداگانه اضافه و آزمایش شوند.
